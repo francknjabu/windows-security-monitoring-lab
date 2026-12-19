@@ -1,0 +1,2 @@
+"Timestamp","Username","Domain","LogonType","FailureReason","Status","SubStatus","SourceIP","Workstation"
+"12/19/2026 4:47:11 AM","jcarter","ADLAB","2","Incorrect password","0xc000006d","0xc000006a","::1","LAB-DC01"

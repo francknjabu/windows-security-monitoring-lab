@@ -1,0 +1,54 @@
+WINDOWS SECURITY MONITORING & INCIDENT INVESTIGATION LAB
+Investigation Summary
+
+1. PROJECT OVERVIEW
+This project demonstrates Windows security event monitoring and incident investigation using PowerShell and Windows Server 2025.
+
+2. ENVIRONMENT
+Operating System: Windows Server 2025
+Environment: Active Directory Domain Controller
+Domain: adlab.local
+Monitoring Source: Windows Security Event Log
+Event ID Monitored: 4625 (Failed Logon)
+
+3. INVESTIGATION FINDINGS
+
+Event Investigated: 4625
+Account: ADLAB\jcarter
+Timestamp: December 19, 2026
+Logon Type: 2
+Failure Reason: Incorrect password
+Status: 0xc000006d
+SubStatus: 0xc000006a
+Source Address: ::1
+Workstation: LAB-DC01
+
+4. ANALYSIS
+The investigation identified a failed authentication attempt involving the account jcarter.
+
+The SubStatus code 0xc000006a indicates that an incorrect password was supplied.
+
+The source address ::1 represents the local loopback address, consistent with the controlled authentication test performed locally on the server.
+
+One failed authentication attempt does not establish malicious activity or a brute-force attack.
+
+5. DETECTION AND AUTOMATION
+Developed PowerShell scripts to:
+- Collect Windows failed authentication events.
+- Extract and interpret event details.
+- Export structured event information to CSV.
+- Group failed attempts by username and source IP.
+- Flag groups containing three or more failed attempts.
+- Generate CSV reports even when no repeated activity is detected.
+
+6. DETECTION RESULTS
+Failed login collection: Successful
+Detailed event analysis: Successful
+Repeated login detection: Successful
+CSV report generation: Successful
+Repeated failures detected: None
+
+7. CONCLUSION
+Successfully configured Windows security auditing and developed PowerShell-based monitoring and investigation tools.
+
+The lab demonstrates practical experience with Windows event logs, authentication monitoring, PowerShell automation, and basic incident investigation.

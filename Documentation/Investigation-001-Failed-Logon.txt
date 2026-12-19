@@ -1,0 +1,30 @@
+WINDOWS SECURITY MONITORING & INCIDENT INVESTIGATION LAB
+Investigation 001: Failed Logon
+
+1. EVENT DETAILS
+Event ID: 4625
+Account: ADLAB\jcarter
+Date: December 19, 2026
+Logon Type: 2
+Failure Reason: Incorrect password
+Status: 0xc000006d
+SubStatus: 0xc000006a
+Source Address: ::1
+Workstation: LAB-DC01
+
+2. INVESTIGATION
+A controlled failed authentication attempt was generated using an intentionally incorrect password.
+
+Windows Security Event ID 4625 recorded the failed attempt.
+
+The SubStatus code 0xc000006a indicates that an incorrect password was supplied.
+
+The source address ::1 represents the local loopback address, consistent with the test being performed locally on the server.
+
+3. SECURITY ASSESSMENT
+The event was generated intentionally for testing.
+
+A single failed authentication attempt does not establish malicious activity or a brute-force attack.
+
+4. CONCLUSION
+The investigation successfully demonstrated how Windows Security logs can be used to identify and analyze failed authentication attempts.
